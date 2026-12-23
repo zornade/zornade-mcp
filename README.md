@@ -1,4 +1,6 @@
 [![Zornade MCP - Italian Cadastre, Geospatial & Real Estate Data MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/zornade/zornade-mcp/badges/score.svg)](https://glama.ai/mcp/servers/zornade/zornade-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zornade-zornade-mcp-ca27ad69/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zornade-zornade-mcp-ca27ad69)
+
 
 # Zornade MCP - Italian Cadastre, Geospatial & Real Estate Data
 
